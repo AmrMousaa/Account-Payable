@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "appId": "0f9a08cd-d46a-4fd2-9444-0c47128c3a99",
+  "appDisplayName": "Ap planning ",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "9ce6fb09-5b63-e9f4-9185-b707b4b3425e",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "05067ade-c6cc-4130-a508-4d59fe3834c9": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+      "displayName": "Microsoft Dataverse",
+      "dataSources": [
+        "commondataserviceforapps"
+      ],
+      "dataSets": {},
+      "xrmConnectionReferenceLogicalName": "cfm_sharedcommondataserviceforapps_39024"
+    }
+  },
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "tmshandoffs": {
+          "entitySetName": "cfm_tmshandoffs",
+          "logicalName": "cfm_tmshandoff"
+        },
+        "users": {
+          "entitySetName": "systemusers",
+          "logicalName": "systemuser"
+        },
+        "finance_aps": {
+          "entitySetName": "cfm_finance_aps",
+          "logicalName": "cfm_finance_ap"
+        },
+        "paymentplans": {
+          "entitySetName": "cfm_paymentplans",
+          "logicalName": "cfm_paymentplan"
+        },
+        "amounthistories": {
+          "entitySetName": "cfm_amounthistories",
+          "logicalName": "cfm_amounthistory"
+        },
+        "scpriorities": {
+          "entitySetName": "cfm_scpriorities",
+          "logicalName": "cfm_scpriority"
+        },
+        "advancedpayments": {
+          "entitySetName": "cfm_advancedpayments",
+          "logicalName": "cfm_advancedpayment"
+        },
+        "insurancecompanies": {
+          "entitySetName": "cfm_insurancecompanies",
+          "logicalName": "cfm_insurancecompany"
+        },
+        "requestbudgets": {
+          "entitySetName": "cfm_requestbudgets",
+          "logicalName": "cfm_requestbudget"
+        },
+        "rolesecurities": {
+          "entitySetName": "cfm_rolesecurities",
+          "logicalName": "cfm_rolesecurity"
+        },
+        "slas": {
+          "entitySetName": "cfm_slas",
+          "logicalName": "cfm_sla"
+        },
+        "slatrackings": {
+          "entitySetName": "cfm_slatrackings",
+          "logicalName": "cfm_slatracking"
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}
